@@ -1,0 +1,221 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2026-03-12 14:21:06.215679",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "basic_info_tab",
+  "register_number",
+  "name1",
+  "animal_type",
+  "animal_group",
+  "breed",
+  "status",
+  "column_break_ifft",
+  "date_of_acquire",
+  "opening_valuation_rate",
+  "total_feeding_cost",
+  "total_treatment_cost",
+  "closing_valuation_rate",
+  "additional_info_tab",
+  "breeding_stock",
+  "height",
+  "description",
+  "method_acquired",
+  "treatment_tab",
+  "total_cost_summary_on_treatement",
+  "treatment_history",
+  "feeding_tab",
+  "total_cost_summary_on_feeding",
+  "feeding_history",
+  "image_tab",
+  "animal_image"
+ ],
+ "fields": [
+  {
+   "fieldname": "register_number",
+   "fieldtype": "Data",
+   "label": "Register number"
+  },
+  {
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "animal_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Animal Type",
+   "options": "Animal Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "animal_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Animal Group",
+   "options": "Animal Group",
+   "reqd": 1
+  },
+  {
+   "fieldname": "breed",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Breed",
+   "options": "Breed",
+   "reqd": 1
+  },
+  {
+   "default": "Active",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nSold\nDead\nSlaughtered\nMissing",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_of_acquire",
+   "fieldtype": "Date",
+   "label": "Date of Acquire",
+   "reqd": 1
+  },
+  {
+   "fieldname": "opening_valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Opening Valuation Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_treatment_cost",
+   "fieldtype": "Currency",
+   "label": "Total Treatment Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_feeding_cost",
+   "fieldtype": "Currency",
+   "label": "Total Feeding Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "closing_valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Closing Valuation Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "basic_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Basic Info"
+  },
+  {
+   "fieldname": "additional_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Info"
+  },
+  {
+   "fieldname": "breeding_stock",
+   "fieldtype": "Select",
+   "label": "Breeding Stock",
+   "options": "Yes\nNo"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "method_acquired",
+   "fieldtype": "Select",
+   "label": "Method Acquired",
+   "options": "Birth\nPurchased\nDonation"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment ",
+   "options": "Treatment Log"
+  },
+  {
+   "fieldname": "total_cost_summary_on_treatement",
+   "fieldtype": "Currency",
+   "label": "Total Cost Summary On Treatement",
+   "read_only": 1
+  },
+  {
+   "fieldname": "feeding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Feeding"
+  },
+  {
+   "fieldname": "total_cost_summary_on_feeding",
+   "fieldtype": "Currency",
+   "label": "Total Cost Summary on Feeding",
+   "read_only": 1
+  },
+  {
+   "fieldname": "image_tab",
+   "fieldtype": "Tab Break",
+   "label": " Image"
+  },
+  {
+   "fieldname": "animal_image",
+   "fieldtype": "Attach Image",
+   "label": "Animal Image"
+  },
+  {
+   "fieldname": "treatment_history",
+   "fieldtype": "Table",
+   "label": "Treatment history",
+   "options": "Treatment Log"
+  },
+  {
+   "fieldname": "feeding_history",
+   "fieldtype": "Table",
+   "label": "Feeding History",
+   "options": "Feeding Log"
+  },
+  {
+   "fieldname": "column_break_ifft",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-25 22:11:24.887580",
+ "modified_by": "Administrator",
+ "module": "Livestock Management System",
+ "name": "Livestock",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "register_number"
+}

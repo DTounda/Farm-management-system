@@ -1,0 +1,151 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:treatment-{#####}",
+ "creation": "2026-03-12 14:52:32.614631",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "entry_type",
+  "animal_id",
+  "group_id",
+  "veterinarian",
+  "treatment_date",
+  "treatment_account",
+  "amended_from",
+  "column_break_byrw",
+  "product",
+  "valuation_rate",
+  "quantity",
+  "total_cost",
+  "warehouse",
+  "section_break_ppni",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "entry_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Entry Type",
+   "options": "Individual\nGroup",
+   "reqd": 1
+  },
+  {
+   "fieldname": "animal_id",
+   "fieldtype": "Link",
+   "label": "Animal ID",
+   "options": "Livestock"
+  },
+  {
+   "fieldname": "group_id",
+   "fieldtype": "Link",
+   "label": "Group ID",
+   "options": "Animal Group"
+  },
+  {
+   "fieldname": "veterinarian",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Veterinarian",
+   "options": "Veterinary",
+   "reqd": 1
+  },
+  {
+   "fieldname": "treatment_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Treatment Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "treatment_account",
+   "fieldtype": "Link",
+   "label": "Treatment Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Product",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "valuation_rate",
+   "fieldtype": "Currency",
+   "label": "Valuation Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Treatment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "label": "Quantity",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_byrw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ppni",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-25 16:47:20.715912",
+ "modified_by": "Administrator",
+ "module": "Livestock Management System",
+ "name": "Treatment",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

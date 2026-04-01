@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:Feeding-{#####}",
+ "creation": "2026-03-12 15:01:22.173077",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ywdt",
+  "amended_from",
+  "entry_type",
+  "animal_id",
+  "group_id",
+  "feeding_date",
+  "feeding_account",
+  "warehouse",
+  "column_break_cxig",
+  "product",
+  "quantity",
+  "valuation_rate",
+  "total_cost",
+  "section_break_ynvi",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ywdt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Feeding",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "entry_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Entry Type",
+   "options": "Individual\nGroup",
+   "reqd": 1
+  },
+  {
+   "fieldname": "animal_id",
+   "fieldtype": "Link",
+   "label": "Animal ID",
+   "options": "Livestock"
+  },
+  {
+   "fieldname": "group_id",
+   "fieldtype": "Link",
+   "label": "Group ID",
+   "options": "Animal Group"
+  },
+  {
+   "fieldname": "feeding_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Feeding Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "feeding_account",
+   "fieldtype": "Link",
+   "label": "Feeding Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Product",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "valuation_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Valuation Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "label": "Quantity ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description "
+  },
+  {
+   "fieldname": "column_break_cxig",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_ynvi",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-25 22:13:55.572792",
+ "modified_by": "Administrator",
+ "module": "Livestock Management System",
+ "name": "Feeding",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-12 15:40:36.392507",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "veterinarian",
+  "treatment_date",
+  "product",
+  "valuation_rate",
+  "quantity",
+  "total_cost",
+  "source_document"
+ ],
+ "fields": [
+  {
+   "fieldname": "veterinarian",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Veterinarian",
+   "options": "Veterinary"
+  },
+  {
+   "fieldname": "treatment_date",
+   "fieldtype": "Date",
+   "in_standard_filter": 1,
+   "label": "Treatment Date"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Product",
+   "options": "Item"
+  },
+  {
+   "fieldname": "valuation_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Valuation Rate"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "source_document",
+   "fieldtype": "Data",
+   "label": "Source Document",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-25 22:21:39.163932",
+ "modified_by": "Administrator",
+ "module": "Livestock Management System",
+ "name": "Treatment Log",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
