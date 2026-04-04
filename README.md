@@ -37,4 +37,5 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 
 
 ### License
-ALU FRAPPE CLUB
+
+mit
